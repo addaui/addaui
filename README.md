@@ -13,10 +13,7 @@ I work at **[Haraj](https://haraj.com.sa)**, building backend services, includin
 
 ### `// nuah`
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/nuah-light.svg">
-  <img src="assets/nuah-dark.svg" width="100%" alt="Nuah: a small kernel with plugins around it">
-</picture>
+<img src="assets/nuah.svg" width="100%" alt="Nuah drawn as a circuit board: a kernel chip with plugin modules wired to it">
 
 **[Nuah](https://github.com/addaui/nuah)** is an open-source framework and runtime in Rust. A small kernel runs plugins, and you make a product by choosing and configuring them.
 
