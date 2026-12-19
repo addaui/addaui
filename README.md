@@ -5,7 +5,7 @@
 
 ### `// work`
 
-<a href="https://haraj.com.sa"><img src="https://github.com/Haraj-backend.png" width="64" height="64" align="left" alt="Haraj" /></a>
+<a href="https://haraj.com.sa"><img src="assets/haraj-logo.png" height="48" align="left" alt="Haraj" /></a>
 
 I work at **[Haraj](https://haraj.com.sa)**, building backend services, including user profiles and integrations with public-sector and commercial partners.
 
