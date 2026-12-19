@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Nuah: a small kernel with plugins around it" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+.t{font-family:-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1f2328}
+.m{font-size:12px;font-weight:500;fill:#59636e}
+.p rect{fill:#ffffff;stroke:#d1d9e0;stroke-width:1.5}
+.p{animation:in .7s ease-out both}
+.p1{animation-delay:.1s}.p2{animation-delay:.3s}.p3{animation-delay:.5s}.p4{animation-delay:.7s}.p5{animation-delay:.9s}
+.w{stroke:#d1d9e0;stroke-width:1.5}
+.f{stroke:#f78166;stroke-width:2;stroke-dasharray:4 12;animation:dash 1.8s linear infinite}
+.core{animation:glow 3s ease-in-out infinite}
+.soon rect{stroke:#f78166;stroke-dasharray:6 5;fill:#ffffff}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes dash{to{stroke-dashoffset:-32}}
+@keyframes glow{0%,100%{opacity:.85}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="900" height="300" rx="16" fill="#ffffff"/>
+<g>
+<line class="w" x1="450" y1="150" x2="150" y2="70"/><line class="w" x1="450" y1="150" x2="150" y2="230"/>
+<line class="w" x1="450" y1="150" x2="750" y2="70"/><line class="w" x1="450" y1="150" x2="750" y2="230"/><line class="w" x1="450" y1="150" x2="450" y2="40"/>
+<line class="f" x1="450" y1="150" x2="150" y2="70"/><line class="f" x1="450" y1="150" x2="750" y2="230" style="animation-delay:-.9s"/><line class="f" x1="450" y1="150" x2="750" y2="70" style="animation-delay:-.5s"/>
+</g>
+<g class="core"><polygon points="450,95 498,122 498,178 450,205 402,178 402,122" fill="#f78166"/><text x="450" y="148" text-anchor="middle" class="t" style="fill:#0d1117">nuah</text><text x="450" y="166" text-anchor="middle" class="t m" style="fill:#0d1117">kernel</text></g>
+<g class="p p1"><rect x="80" y="48" width="140" height="44" rx="8"/><text x="150" y="76" text-anchor="middle" class="t">http</text></g>
+<g class="p p2"><rect x="80" y="208" width="140" height="44" rx="8"/><text x="150" y="236" text-anchor="middle" class="t">files</text></g>
+<g class="p p3"><rect x="680" y="48" width="140" height="44" rx="8"/><text x="750" y="76" text-anchor="middle" class="t">appearance</text></g>
+<g class="p p4"><rect x="680" y="208" width="140" height="44" rx="8"/><text x="750" y="236" text-anchor="middle" class="t">metrics</text></g>
+<g class="p p5 soon"><rect x="380" y="18" width="140" height="44" rx="8"/><text x="450" y="38" text-anchor="middle" class="t">AI harness</text><text x="450" y="54" text-anchor="middle" class="t m">coming soon</text></g>
+</svg>
